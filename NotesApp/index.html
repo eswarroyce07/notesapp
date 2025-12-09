@@ -1,0 +1,81 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My College Notes</h1>
+            <p>Keep track of your lectures and ideas</p>
+        </header>
+
+        <div class="input-section">
+            <input type="text" id="note-title" placeholder="Note Title">
+            <textarea id="note-text" placeholder="Write your note here"></textarea>
+            <button id="add-btn">Add Note</button>
+        </div>
+
+        <div id="notes-container" class="notes-grid">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Notes App - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <div id="auth-section">
+            <header>
+                <h1>Student Login</h1>
+                <p>Please login to access your private notes</p>
+            </header>
+            
+            <div class="auth-box">
+                <input type="text" id="username" placeholder="Username">
+                <input type="password" id="password" placeholder="Password">
+                
+                <div class="buttons">
+                    <button id="login-btn">Login</button>
+                    <button id="register-btn" class="secondary-btn">Register New User</button>
+                </div>
+                <p id="auth-message"></p>
+            </div>
+        </div>
+
+        <div id="app-section" class="hidden">
+            <header>
+                <h1 id="welcome-msg">My Notes</h1>
+                <button id="logout-btn" class="logout-btn">Logout</button>
+            </header>
+
+            <div class="input-section">
+                <input type="text" id="note-title" placeholder="Note Title (e.g., Physics 101)">
+                <textarea id="note-text" placeholder="Write your note here"></textarea>
+                <button id="add-btn">Add Note</button>
+            </div>
+
+            <div id="notes-container" class="notes-grid">
+                </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
